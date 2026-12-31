@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -160 320 320"><defs>
+<linearGradient id="g" x2=".7" y2="1"><stop stop-color="#fff5bf"/><stop offset=".36" stop-color="#c0832b"/><stop offset=".7" stop-color="#ffe1a0"/><stop offset="1" stop-color="#925520"/></linearGradient>
+<linearGradient id="h"><stop stop-color="#693a12"/><stop offset="1" stop-color="#e4aa4d"/></linearGradient>
+<g id="p"><path d="M0 -143L37 -88 0 -42 -37 -88Z" fill="url(#g)"/><path d="M0 -143L0 -42 -37 -88Z" fill="url(#h)"/><path d="M0 -143L0 -42 9 -87Z" fill="#fff1b2"/><path d="M-37 -88L0 -42 37 -88 0 -71Z" fill="#6e441d" opacity=".68"/></g></defs>
+<circle r="153" stroke="url(#g)" stroke-width="4" fill="#08161f"/><circle r="146" fill="none" stroke="#41cfb7" stroke-dasharray="2 10"/>
+<use href="#p"/><use href="#p" transform="rotate(45)"/><use href="#p" transform="rotate(90)"/><use href="#p" transform="rotate(135)"/><use href="#p" transform="rotate(180)"/><use href="#p" transform="rotate(225)"/><use href="#p" transform="rotate(270)"/><use href="#p" transform="rotate(315)"/>
+<path d="M-14 -25L28 0 -14 25Z" fill="#66f4d6"/><path d="M-14 -25L28 0 -14 0Z" fill="#b9fff4"/></svg>
